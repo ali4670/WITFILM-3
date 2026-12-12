@@ -1,5 +1,7 @@
 # WITFILM
 
+![Project banner](./assets/banner.svg)
+
 A frontend web project for **WITFILM** (Delta), built with **React + Vite**.
 
 ## Live / Demo
